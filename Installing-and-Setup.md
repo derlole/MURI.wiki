@@ -1,1 +1,1 @@
-Welcome to the MURI wiki!
+Hier werden Informationen über die installation unserer software bis zur aktiven nutzung hin kommen
