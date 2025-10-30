@@ -1,0 +1,1 @@
+# Ros hat eine Furchtbare dokumentation, wenn man ca alle Dokus zusammen nimmt und einem llm gibt, dann kommen da zwar halbwegs verwertbare sachen raus, aber warum entwickelt man nicht einfach eine gescheite einheitliche doku auf einer webseite?!
